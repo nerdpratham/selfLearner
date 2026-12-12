@@ -17,8 +17,8 @@ python 02_chatbot.py
 
 ## Plan
 
-- [ ] 1. Setup and basics
-- [ ] 2. First chatbot
+- [x] 1. Setup and basics
+- [x] 2. First chatbot
 - [ ] 3. Tools
 - [ ] 4. Memory
 - [ ] 5. Learning loop
