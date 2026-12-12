@@ -13,13 +13,14 @@ A beginner project: building an AI agent that improves by saving lessons and reu
 ```
 python 01_basics.py
 python 02_chatbot.py
+python 03_tools.py
 ```
 
 ## Plan
 
 - [x] 1. Setup and basics
 - [x] 2. First chatbot
-- [ ] 3. Tools
+- [x] 3. Tools
 - [ ] 4. Memory
 - [ ] 5. Learning loop
 - [ ] 6. Measure improvement
