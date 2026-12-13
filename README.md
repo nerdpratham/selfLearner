@@ -15,6 +15,7 @@ python 01_basics.py
 python 02_chatbot.py
 python 03_tools.py
 python 04_memory.py
+python 05_learning.py
 ```
 
 ## Plan
@@ -23,6 +24,6 @@ python 04_memory.py
 - [x] 2. First chatbot
 - [x] 3. Tools
 - [x] 4. Memory
-- [ ] 5. Learning loop
+- [x] 5. Learning loop
 - [ ] 6. Measure improvement
 - [ ] 7. Web page and safety limits
