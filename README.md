@@ -16,6 +16,7 @@ python 02_chatbot.py
 python 03_tools.py
 python 04_memory.py
 python 05_learning.py
+python 06_measure.py
 ```
 
 ## Plan
@@ -25,5 +26,5 @@ python 05_learning.py
 - [x] 3. Tools
 - [x] 4. Memory
 - [x] 5. Learning loop
-- [ ] 6. Measure improvement
+- [x] 6. Measure improvement
 - [ ] 7. Web page and safety limits

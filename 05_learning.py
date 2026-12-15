@@ -49,7 +49,7 @@ def pick_tools(question):
     wanted = []
     if re.search(r"\d\s*(%|[-+*/x]|plus|minus|times|divided)", text):
         wanted.append("calculate")
-    if re.search(r"\b(time|date|day|today)\b", text):
+    if re.search(r"\b(what time|what day|what date|today|current time|current date)\b", text):
         wanted.append("current_time")
     if re.search(r"\b(read|file)\b|\.(md|txt|py|json)\b", text):
         wanted.append("read_file")
